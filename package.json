@@ -1,0 +1,28 @@
+{
+  "name": "odoo-browser-rpc",
+  "version": "1.0.0",
+  "description": "A lightweight Odoo JSON-RPC client for the browser, supporting session handling and call_kw.",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "build": "bun build ./index.ts --outdir ./dist --target node --minify",
+    "prepublishOnly": "bun run build"
+  },
+  "devDependencies": {
+    "bun-types": "latest",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "odoo",
+    "jsonrpc",
+    "browser",
+    "api",
+    "xmlrpc"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
